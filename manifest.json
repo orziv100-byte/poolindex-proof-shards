@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "source": "airdrop-paraswap-psp-2021",
+      "block": "26501247",
+      "builtAt": "2026-11-26T18:45:37.706Z",
+      "roots": {
+        "0x090e53c44e8a9b6b1bca800e881455b921aec420": "0x391e56ca48c62562599a4fc384ea96a0b28f3b6af2a47a07717466e24a0a9d2c"
+      },
+      "entries": 19999,
+      "folding": 19999,
+      "open": 4682
+    },
+    {
+      "source": "airdrop-rss3",
+      "block": "26501247",
+      "builtAt": "2026-11-26T18:46:11.678Z",
+      "roots": {
+        "0xf724bcd307a4a76d92d3b37ec7d01708ceb6cb45": "0x145f8fc8c06ec6fda79bfb1bc7767bf1698575ad2096614c673a3d052a3d2c19"
+      },
+      "entries": 57913,
+      "folding": 57913,
+      "open": 57877
+    },
+    {
+      "source": "protocol-morpho-legacy-urd",
+      "block": "26501247",
+      "builtAt": "2026-11-26T18:46:50.745Z",
+      "roots": {
+        "0x330eefa8a787552dc5cad3c3ca644844b1e61ddb": "0x33634061d69bab33333f3cc46065e9afdbb9dbb4bebe485b2728b3a7ab853bfc",
+        "0x678ddc1d07eaa166521325394cdeb1e4c086df43": "0x8deb676688fd9a2cd278629fbc20014292e7d443fcb7b02282398fae34849080",
+        "0xfa1320d7ac3f047bd958f5b92dfc07b9f316dc6b": "0x553826712c9182c0f5bb617b0bcaff69400d6f2907c607b99f0914f31b6de62a",
+        "0x2efd4625d0c149ebadf118ec5446c6de24d916a4": "0x6d8e21d45dde50c7134b7badcb24a5a8aa870c372feb7d2649d367eb75a933ce",
+        "0x7815cab40d9b83021f55418a013ccec3813646fb": "0x0df10cd5113518eaff2edb0990f1e7af5e333f7cf72b6cf42443fbbd4a3cdf1b",
+        "0xb5b17231e2c89ca34ce94b8cb895a9b124bb466e": "0x703620cd0ba4bf378979c315f6cf1409cca1278f454d8e31f93c696badb968b3",
+        "0xfd9b178257ae397a674698834628262fd858aad3": "0x6a4a74aba9c0925814a695637602628a514a7844ed4a5d3b3b21708455241203"
+      },
+      "entries": 50925,
+      "folding": 50925,
+      "open": 32231
+    }
+  ]
+}
