@@ -14,3 +14,10 @@ Public Merkle proofs of three airdrop and reward distributors on Ethereum, split
 - **How the app checks it:** at every scan, the app checks each row again on chain: the proof against the root on chain now, what was already claimed, and what the contract holds. A row claimed since the build reads as claimed, never as money.
 
 Built with `scripts/build-proof-shards.mts` in the PoolIndex repository (read-only reads of Ethereum, block in `manifest.json`).
+
+## protocol-votium-bribes (added 2026-11-30)
+
+Votium MultiMerkleStash bribes, current round of each of the 73 tokens in github.com/oo-00/Votium
+merkle/activeTokens.json. Built by scripts/build-votium-shards.mts in claim-scout: only tokens whose file root equals
+merkleRoot(token) on chain; every proof folds; only rows with isClaimed(token, index) = false. Rebuilt every round.
+Each shard carries the roots it was built from, so a device skips a token whose root changed since.
