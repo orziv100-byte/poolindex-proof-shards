@@ -1,13 +1,13 @@
 {
  "source": "protocol-votium-bribes",
- "block": "26530705",
- "builtAt": "2026-11-30T21:14:03.369Z",
+ "block": "26555453",
+ "builtAt": "2026-12-04T08:01:58.968Z",
  "tokens": [
   {
    "symbol": "WETH",
    "entries": 1804,
    "folding": 1804,
-   "open": 1707
+   "open": 1706
   },
   {
    "symbol": "DAI",
@@ -19,7 +19,7 @@
    "symbol": "CRV",
    "entries": 3118,
    "folding": 3118,
-   "open": 2860
+   "open": 2857
   },
   {
    "symbol": "SNX",
@@ -79,7 +79,7 @@
    "symbol": "CVX",
    "entries": 3894,
    "folding": 3894,
-   "open": 3840
+   "open": 3825
   },
   {
    "symbol": "TRIBE",
@@ -193,7 +193,7 @@
    "symbol": "USDD",
    "entries": 1869,
    "folding": 1869,
-   "open": 1419
+   "open": 1418
   },
   {
    "symbol": "cvxCRV",
@@ -217,7 +217,7 @@
    "symbol": "USDC",
    "entries": 2326,
    "folding": 2326,
-   "open": 2294
+   "open": 2286
   },
   {
    "symbol": "MULTI",
@@ -313,19 +313,19 @@
    "symbol": "USDT",
    "entries": 743,
    "folding": 743,
-   "open": 595
+   "open": 594
   },
   {
    "symbol": "crvUSD",
    "entries": 750,
    "folding": 750,
-   "open": 698
+   "open": 694
   },
   {
    "symbol": "FXN",
    "entries": 1039,
    "folding": 1039,
-   "open": 1008
+   "open": 1003
   },
   {
    "symbol": "GHO",
@@ -367,7 +367,7 @@
    "symbol": "RSUP",
    "entries": 560,
    "folding": 560,
-   "open": 531
+   "open": 525
   },
   {
    "symbol": "SDEX",
@@ -391,19 +391,19 @@
    "symbol": "DOLA",
    "entries": 427,
    "folding": 427,
-   "open": 402
+   "open": 398
   },
   {
    "symbol": "WFRAX",
    "entries": 477,
    "folding": 477,
-   "open": 441
+   "open": 432
   },
   {
    "symbol": "YB",
    "entries": 483,
    "folding": 483,
-   "open": 450
+   "open": 441
   },
   {
    "symbol": "pmUSD",
@@ -427,19 +427,19 @@
    "symbol": "BOLD",
    "entries": 320,
    "folding": 320,
-   "open": 292
+   "open": 287
   },
   {
    "symbol": "frxUSD",
    "entries": 311,
    "folding": 311,
-   "open": 281
+   "open": 274
   },
   {
    "symbol": "SWAN",
    "entries": 178,
    "folding": 178,
-   "open": 158
+   "open": 154
   }
  ]
 }
