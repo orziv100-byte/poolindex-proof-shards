@@ -1,61 +1,61 @@
 {
  "source": "protocol-votium-bribes",
- "block": "26555453",
- "builtAt": "2026-12-04T08:01:58.968Z",
+ "block": "26655899",
+ "builtAt": "2026-12-18T08:01:58.629Z",
  "tokens": [
   {
    "symbol": "WETH",
    "entries": 1804,
    "folding": 1804,
-   "open": 1706
+   "open": 1694
   },
   {
    "symbol": "DAI",
    "entries": 2210,
    "folding": 2210,
-   "open": 1998
+   "open": 1993
   },
   {
    "symbol": "CRV",
    "entries": 3118,
    "folding": 3118,
-   "open": 2857
+   "open": 2850
   },
   {
    "symbol": "SNX",
    "entries": 1924,
    "folding": 1924,
-   "open": 1710
+   "open": 1709
   },
   {
    "symbol": "LDO",
    "entries": 3185,
    "folding": 3185,
-   "open": 1631
+   "open": 1628
   },
   {
    "symbol": "USDN",
    "entries": 1883,
    "folding": 1883,
-   "open": 1255
+   "open": 1251
   },
   {
    "symbol": "ALCX",
    "entries": 3652,
    "folding": 3652,
-   "open": 3336
+   "open": 3327
   },
   {
    "symbol": "FXS",
    "entries": 3016,
    "folding": 3016,
-   "open": 2794
+   "open": 2791
   },
   {
    "symbol": "SPELL",
    "entries": 3539,
    "folding": 3539,
-   "open": 3085
+   "open": 3081
   },
   {
    "symbol": "BADGER",
@@ -67,25 +67,25 @@
    "symbol": "EURS",
    "entries": 2417,
    "folding": 2417,
-   "open": 1905
+   "open": 1902
   },
   {
    "symbol": "MTA",
    "entries": 3139,
    "folding": 3139,
-   "open": 2900
+   "open": 2898
   },
   {
    "symbol": "CVX",
-   "entries": 3894,
-   "folding": 3894,
-   "open": 3825
+   "entries": 3896,
+   "folding": 3896,
+   "open": 3831
   },
   {
    "symbol": "TRIBE",
    "entries": 3208,
    "folding": 3208,
-   "open": 2008
+   "open": 2004
   },
   {
    "symbol": "LUNA",
@@ -97,31 +97,31 @@
    "symbol": "OGN",
    "entries": 2359,
    "folding": 2359,
-   "open": 2079
+   "open": 2075
   },
   {
    "symbol": "ANGLE",
    "entries": 3148,
    "folding": 3148,
-   "open": 2473
+   "open": 2470
   },
   {
    "symbol": "RAI",
    "entries": 1554,
    "folding": 1554,
-   "open": 1124
+   "open": 1121
   },
   {
    "symbol": "FLX",
    "entries": 3410,
    "folding": 3410,
-   "open": 2871
+   "open": 2865
   },
   {
    "symbol": "T",
    "entries": 2879,
    "folding": 2879,
-   "open": 2311
+   "open": 2305
   },
   {
    "symbol": "UST",
@@ -133,37 +133,37 @@
    "symbol": "GRO",
    "entries": 1555,
    "folding": 1555,
-   "open": 1339
+   "open": 1337
   },
   {
    "symbol": "INV",
    "entries": 2197,
    "folding": 2197,
-   "open": 1997
+   "open": 1992
   },
   {
    "symbol": "LFT",
    "entries": 960,
    "folding": 960,
-   "open": 695
+   "open": 693
   },
   {
    "symbol": "LYRA",
    "entries": 1494,
    "folding": 1494,
-   "open": 1233
+   "open": 1232
   },
   {
    "symbol": "JPEG",
    "entries": 1641,
    "folding": 1641,
-   "open": 1295
+   "open": 1294
   },
   {
    "symbol": "STG",
    "entries": 2015,
    "folding": 2015,
-   "open": 1499
+   "open": 1496
   },
   {
    "symbol": "WGEIST",
@@ -175,49 +175,49 @@
    "symbol": "GNO",
    "entries": 2296,
    "folding": 2296,
-   "open": 1734
+   "open": 1731
   },
   {
    "symbol": "TUSD",
    "entries": 1965,
    "folding": 1965,
-   "open": 1454
+   "open": 1451
   },
   {
    "symbol": "APEFI",
    "entries": 1664,
    "folding": 1664,
-   "open": 1489
+   "open": 1488
   },
   {
    "symbol": "USDD",
    "entries": 1869,
    "folding": 1869,
-   "open": 1418
+   "open": 1414
   },
   {
    "symbol": "cvxCRV",
    "entries": 1256,
    "folding": 1256,
-   "open": 868
+   "open": 867
   },
   {
    "symbol": "FRAX",
    "entries": 757,
    "folding": 757,
-   "open": 539
+   "open": 538
   },
   {
    "symbol": "CLEV",
    "entries": 1241,
    "folding": 1241,
-   "open": 909
+   "open": 908
   },
   {
    "symbol": "USDC",
    "entries": 2326,
    "folding": 2326,
-   "open": 2286
+   "open": 2258
   },
   {
    "symbol": "MULTI",
@@ -229,7 +229,7 @@
    "symbol": "CNC",
    "entries": 1401,
    "folding": 1401,
-   "open": 1332
+   "open": 1330
   },
   {
    "symbol": "eUSD",
@@ -247,37 +247,37 @@
    "symbol": "sdFXS",
    "entries": 1103,
    "folding": 1103,
-   "open": 985
+   "open": 983
   },
   {
    "symbol": "wBETH",
    "entries": 785,
    "folding": 785,
-   "open": 560
+   "open": 559
   },
   {
    "symbol": "OGV",
    "entries": 1041,
    "folding": 1041,
-   "open": 723
+   "open": 721
   },
   {
    "symbol": "MET",
    "entries": 1123,
    "folding": 1123,
-   "open": 848
+   "open": 847
   },
   {
    "symbol": "GRAI",
    "entries": 548,
    "folding": 548,
-   "open": 522
+   "open": 521
   },
   {
    "symbol": "PRISMA",
    "entries": 1940,
    "folding": 1940,
-   "open": 1684
+   "open": 1683
   },
   {
    "symbol": "cvxPrisma",
@@ -313,25 +313,25 @@
    "symbol": "USDT",
    "entries": 743,
    "folding": 743,
-   "open": 594
+   "open": 588
   },
   {
    "symbol": "crvUSD",
    "entries": 750,
    "folding": 750,
-   "open": 694
+   "open": 676
   },
   {
    "symbol": "FXN",
-   "entries": 1039,
-   "folding": 1039,
-   "open": 1003
+   "entries": 1043,
+   "folding": 1043,
+   "open": 1005
   },
   {
    "symbol": "GHO",
    "entries": 674,
    "folding": 674,
-   "open": 464
+   "open": 463
   },
   {
    "symbol": "TXJP",
@@ -349,13 +349,13 @@
    "symbol": "ZUN",
    "entries": 554,
    "folding": 554,
-   "open": 485
+   "open": 482
   },
   {
    "symbol": "DINERO",
    "entries": 440,
    "folding": 440,
-   "open": 287
+   "open": 284
   },
   {
    "symbol": "AIOZ",
@@ -367,19 +367,19 @@
    "symbol": "RSUP",
    "entries": 560,
    "folding": 560,
-   "open": 525
+   "open": 523
   },
   {
    "symbol": "SDEX",
    "entries": 340,
    "folding": 340,
-   "open": 226
+   "open": 225
   },
   {
    "symbol": "USDf",
    "entries": 172,
    "folding": 172,
-   "open": 109
+   "open": 108
   },
   {
    "symbol": "ASF",
@@ -389,57 +389,57 @@
   },
   {
    "symbol": "DOLA",
-   "entries": 427,
-   "folding": 427,
-   "open": 398
+   "entries": 435,
+   "folding": 435,
+   "open": 404
   },
   {
    "symbol": "WFRAX",
-   "entries": 477,
-   "folding": 477,
-   "open": 432
+   "entries": 473,
+   "folding": 473,
+   "open": 437
   },
   {
    "symbol": "YB",
    "entries": 483,
    "folding": 483,
-   "open": 441
+   "open": 447
   },
   {
    "symbol": "pmUSD",
    "entries": 420,
    "folding": 420,
-   "open": 170
+   "open": 167
   },
   {
    "symbol": "tBTC",
    "entries": 292,
    "folding": 292,
-   "open": 153
+   "open": 151
   },
   {
    "symbol": "reUSD",
    "entries": 311,
    "folding": 311,
-   "open": 173
+   "open": 169
   },
   {
    "symbol": "BOLD",
-   "entries": 320,
-   "folding": 320,
-   "open": 287
+   "entries": 325,
+   "folding": 325,
+   "open": 291
   },
   {
    "symbol": "frxUSD",
    "entries": 311,
    "folding": 311,
-   "open": 274
+   "open": 256
   },
   {
    "symbol": "SWAN",
-   "entries": 178,
-   "folding": 178,
-   "open": 154
+   "entries": 195,
+   "folding": 195,
+   "open": 169
   }
  ]
 }
